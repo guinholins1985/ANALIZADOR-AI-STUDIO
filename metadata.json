@@ -1,0 +1,5 @@
+{
+  "name": "Analisador de Projetos AI Studio",
+  "description": "Uma aplicação que recebe a URL de um projeto do Google AI Studio, fornece uma análise conceitual de suas potenciais funcionalidades, sugere melhorias e descreve resultados de testes hipotéticos usando a API Gemini.",
+  "requestFramePermissions": []
+}
